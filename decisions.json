@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "seed": 20261221,
+  "event_count": 6000000,
+  "baseline_window": 10,
+  "score_floor": 80,
+  "windows": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "cohorts": [
+    "All",
+    "Wire",
+    "ACH",
+    "Instant"
+  ],
+  "results": [
+    {
+      "cohort": "All",
+      "window": 1,
+      "events": 6000000,
+      "replays": 264853,
+      "true_holds": 7181,
+      "false_holds": 18597,
+      "missed_replays": 257672
+    },
+    {
+      "cohort": "All",
+      "window": 5,
+      "events": 6000000,
+      "replays": 264853,
+      "true_holds": 36527,
+      "false_holds": 94439,
+      "missed_replays": 228326
+    },
+    {
+      "cohort": "All",
+      "window": 10,
+      "events": 6000000,
+      "replays": 264853,
+      "true_holds": 73477,
+      "false_holds": 188918,
+      "missed_replays": 191376
+    },
+    {
+      "cohort": "All",
+      "window": 15,
+      "events": 6000000,
+      "replays": 264853,
+      "true_holds": 110011,
+      "false_holds": 283472,
+      "missed_replays": 154842
+    },
+    {
+      "cohort": "All",
+      "window": 20,
+      "events": 6000000,
+      "replays": 264853,
+      "true_holds": 146514,
+      "false_holds": 378246,
+      "missed_replays": 118339
+    },
+    {
+      "cohort": "All",
+      "window": 30,
+      "events": 6000000,
+      "replays": 264853,
+      "true_holds": 168530,
+      "false_holds": 567475,
+      "missed_replays": 96323
+    },
+    {
+      "cohort": "ACH",
+      "window": 1,
+      "events": 3120197,
+      "replays": 99632,
+      "true_holds": 2697,
+      "false_holds": 9717,
+      "missed_replays": 96935
+    },
+    {
+      "cohort": "ACH",
+      "window": 5,
+      "events": 3120197,
+      "replays": 99632,
+      "true_holds": 13726,
+      "false_holds": 49643,
+      "missed_replays": 85906
+    },
+    {
+      "cohort": "ACH",
+      "window": 10,
+      "events": 3120197,
+      "replays": 99632,
+      "true_holds": 27538,
+      "false_holds": 99421,
+      "missed_replays": 72094
+    },
+    {
+      "cohort": "ACH",
+      "window": 15,
+      "events": 3120197,
+      "replays": 99632,
+      "true_holds": 41260,
+      "false_holds": 149209,
+      "missed_replays": 58372
+    },
+    {
+      "cohort": "ACH",
+      "window": 20,
+      "events": 3120197,
+      "replays": 99632,
+      "true_holds": 55068,
+      "false_holds": 198897,
+      "missed_replays": 44564
+    },
+    {
+      "cohort": "ACH",
+      "window": 30,
+      "events": 3120197,
+      "replays": 99632,
+      "true_holds": 63341,
+      "false_holds": 298567,
+      "missed_replays": 36291
+    },
+    {
+      "cohort": "Instant",
+      "window": 1,
+      "events": 1199108,
+      "replays": 84701,
+      "true_holds": 2293,
+      "false_holds": 3621,
+      "missed_replays": 82408
+    },
+    {
+      "cohort": "Instant",
+      "window": 5,
+      "events": 1199108,
+      "replays": 84701,
+      "true_holds": 11712,
+      "false_holds": 18268,
+      "missed_replays": 72989
+    },
+    {
+      "cohort": "Instant",
+      "window": 10,
+      "events": 1199108,
+      "replays": 84701,
+      "true_holds": 23686,
+      "false_holds": 36531,
+      "missed_replays": 61015
+    },
+    {
+      "cohort": "Instant",
+      "window": 15,
+      "events": 1199108,
+      "replays": 84701,
+      "true_holds": 35328,
+      "false_holds": 54916,
+      "missed_replays": 49373
+    },
+    {
+      "cohort": "Instant",
+      "window": 20,
+      "events": 1199108,
+      "replays": 84701,
+      "true_holds": 46870,
+      "false_holds": 73384,
+      "missed_replays": 37831
+    },
+    {
+      "cohort": "Instant",
+      "window": 30,
+      "events": 1199108,
+      "replays": 84701,
+      "true_holds": 53895,
+      "false_holds": 110037,
+      "missed_replays": 30806
+    },
+    {
+      "cohort": "Wire",
+      "window": 1,
+      "events": 1680695,
+      "replays": 80520,
+      "true_holds": 2191,
+      "false_holds": 5259,
+      "missed_replays": 78329
+    },
+    {
+      "cohort": "Wire",
+      "window": 5,
+      "events": 1680695,
+      "replays": 80520,
+      "true_holds": 11089,
+      "false_holds": 26528,
+      "missed_replays": 69431
+    },
+    {
+      "cohort": "Wire",
+      "window": 10,
+      "events": 1680695,
+      "replays": 80520,
+      "true_holds": 22253,
+      "false_holds": 52966,
+      "missed_replays": 58267
+    },
+    {
+      "cohort": "Wire",
+      "window": 15,
+      "events": 1680695,
+      "replays": 80520,
+      "true_holds": 33423,
+      "false_holds": 79347,
+      "missed_replays": 47097
+    },
+    {
+      "cohort": "Wire",
+      "window": 20,
+      "events": 1680695,
+      "replays": 80520,
+      "true_holds": 44576,
+      "false_holds": 105965,
+      "missed_replays": 35944
+    },
+    {
+      "cohort": "Wire",
+      "window": 30,
+      "events": 1680695,
+      "replays": 80520,
+      "true_holds": 51294,
+      "false_holds": 158871,
+      "missed_replays": 29226
+    }
+  ],
+  "samples": {
+    "Wire": [
+      {
+        "id": "P-0000180",
+        "channel": "Wire",
+        "minutes": 9,
+        "score": 87,
+        "duplicate": true
+      },
+      {
+        "id": "P-0000081",
+        "channel": "Wire",
+        "minutes": 7,
+        "score": 83,
+        "duplicate": false
+      },
+      {
+        "id": "P-0000044",
+        "channel": "Wire",
+        "minutes": 22,
+        "score": 98,
+        "duplicate": true
+      },
+      {
+        "id": "P-0000099",
+        "channel": "Wire",
+        "minutes": 30,
+        "score": 93,
+        "duplicate": false
+      }
+    ],
+    "ACH": [
+      {
+        "id": "P-0000442",
+        "channel": "ACH",
+        "minutes": 8,
+        "score": 91,
+        "duplicate": true
+      },
+      {
+        "id": "P-0000041",
+        "channel": "ACH",
+        "minutes": 10,
+        "score": 81,
+        "duplicate": false
+      },
+      {
+        "id": "P-0000098",
+        "channel": "ACH",
+        "minutes": 19,
+        "score": 83,
+        "duplicate": true
+      },
+      {
+        "id": "P-0000073",
+        "channel": "ACH",
+        "minutes": 13,
+        "score": 86,
+        "duplicate": false
+      }
+    ],
+    "Instant": [
+      {
+        "id": "P-0000468",
+        "channel": "Instant",
+        "minutes": 8,
+        "score": 82,
+        "duplicate": true
+      },
+      {
+        "id": "P-0000264",
+        "channel": "Instant",
+        "minutes": 1,
+        "score": 83,
+        "duplicate": false
+      },
+      {
+        "id": "P-0000023",
+        "channel": "Instant",
+        "minutes": 23,
+        "score": 92,
+        "duplicate": true
+      },
+      {
+        "id": "P-0000053",
+        "channel": "Instant",
+        "minutes": 12,
+        "score": 82,
+        "duplicate": false
+      }
+    ]
+  }
+}

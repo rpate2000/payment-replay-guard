@@ -1,0 +1,9 @@
+2 | 0 | 0 | CO-ROUTINE windows
+3 | 2 | 0 | SCAN 6 CONSTANT ROWS
+19 | 0 | 0 | MATERIALIZE cohorts
+21 | 19 | 0 | SCAN 4 CONSTANT ROWS
+45 | 0 | 22 | SCAN windows
+50 | 0 | 20 | SCAN cohorts
+52 | 0 | 215 | SCAN evidence
+59 | 0 | 0 | USE TEMP B-TREE FOR GROUP BY
+151 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY
